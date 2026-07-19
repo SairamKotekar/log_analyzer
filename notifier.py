@@ -6,8 +6,8 @@ def send_alert(error_count):
     email = EmailMessage()
 
     email["Subject"] = "CRITICAL SERVER ALERT"
-    email["From"] = "sairamkotekar@gmail.com"
-    email["To"] = "sairamkotekar@gmail.com"
+    email["From"] = "abc@mail.com"
+    email["To"] = "abc@mail.com"
 
     email.set_content(
         f"""
@@ -23,7 +23,7 @@ Immediate investigation required.
         smtp.starttls()
 
         smtp.login(
-            "sairamkotekar@gmail.com",
+            "abc@mail.com",
             "vacfefqyhqwcbota"
         )
 
